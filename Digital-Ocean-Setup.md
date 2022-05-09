@@ -1,5 +1,5 @@
 # Prerequisites
-* Domain name (required to allow HTTPS with the relay server)
+* Domain name (required for HTTPS traffic with the relay server API)
 
 ## VPS Setup
 1. Create a new [Digital Ocean droplet with Docker](https://marketplace.digitalocean.com/apps/docker) preinstalled.
