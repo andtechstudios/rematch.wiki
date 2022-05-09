@@ -26,3 +26,12 @@ As of this v0.3.1, you will need to setup your own reverse proxy.
 2. Create the Caddyfile. An example can be found below.
 3. Apply the Caddyfile to the web server.
 4. Verify the setup by visiting `https://example.com/api/servers`. If the page responds with `[]`, then your server is up and running.
+
+```
+relay.andtechstudios.com {
+
+	handle /api/* {
+		reverse_proxy localhost:8080
+	}
+}
+```
