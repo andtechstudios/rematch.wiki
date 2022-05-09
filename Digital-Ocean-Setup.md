@@ -9,6 +9,10 @@
 2. **Recommended:** Assign a [floating IP](https://docs.digitalocean.com/products/networking/floating-ips/) to the newly created droplet.
 3. Visit your domain name registrar (e.g. GoDaddy, Google Domains), and add a new DNS record which resolves to the IP address of the droplet.
 
+| Host name | Type | TTL | Data |
+| --- | --- | --- | --- |
+| relay | A | 3600 | <DROPLET_IP_HERE> |
+
 ## Relay Setup
 2. Clone this repository.
 3. Obtain a PFX certificate ([instructions](https://mirror-networking.gitbook.io/docs/transports/websockets-transport#setting-up-ssl)).
