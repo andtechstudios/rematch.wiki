@@ -20,6 +20,7 @@
 
 4. Move `cert.json` and `cert.pfx` to the same directory as `docker-compose.yml`.
 5. Update the environment variables in `docker-compose.yaml`.
+5. Update the environment variables in `.env`.
 5. Start the server with `docker-compose up`.
 
 ## Reverse Proxy
@@ -39,3 +40,6 @@ relay.andtechstudios.com {
 	}
 }
 ```
+
+# Conclusion
+* Remember to set `LRM Auth Key` on your `Light Reflective Mirror Transport` component. This value should match the `AUTH_KEY` environment variable from `.env`.
