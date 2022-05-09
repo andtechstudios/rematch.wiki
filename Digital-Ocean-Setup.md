@@ -8,6 +8,6 @@
 
 ## Relay Setup
 2. Clone this repository.
-3. Setup SSL/TSL ([instructions](https://mirror-networking.gitbook.io/docs/transports/websockets-transport#setting-up-ssl)).
+3. Obtain a PFX certificate ([instructions](https://mirror-networking.gitbook.io/docs/transports/websockets-transport#setting-up-ssl)).
 4. Move `cert.json` and `cert.pfx` to the same directory as `docker-compose.yml`.
 5. Start the server with `docker-compose up`.
