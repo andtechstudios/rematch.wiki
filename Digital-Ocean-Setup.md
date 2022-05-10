@@ -33,7 +33,7 @@ As of this v0.3.1, you will need to setup your own reverse proxy.
 4. Verify the setup by visiting `https://example.com/api/servers`. If the page responds with `[]`, then your server is up and running.
 
 ```
-relay.andtechstudios.com {
+relay.example.com {
 
 	handle /api/* {
 		reverse_proxy localhost:8080
