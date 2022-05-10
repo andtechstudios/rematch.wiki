@@ -14,14 +14,14 @@
 | relay | A | 3600 | <DROPLET_IP_HERE> |
 
 ## Relay Setup
-2. Clone this repository.
-3. Obtain a PFX certificate ([instructions](https://mirror-networking.gitbook.io/docs/transports/websockets-transport#setting-up-ssl)).
+1. Clone this repository.
+2. Obtain a PFX certificate ([instructions](https://mirror-networking.gitbook.io/docs/transports/websockets-transport#setting-up-ssl)).
     * WARNING: If you have created the droplet using the Docker marketplace app, you may need to allow port 80 during the `certbot` steps.
 
-4. Move `cert.json` and `cert.pfx` to the same directory as `docker-compose.yml`.
-5. Update the environment variables in `docker-compose.yaml`.
+3. Move `cert.json` and `cert.pfx` to the same directory as `docker-compose.yml`.
+4. Update the environment variables in `docker-compose.yaml`.
 5. Update the environment variables in `.env`.
-5. Start the server with `docker-compose up`.
+6. Start the server with `docker-compose up`.
 
 ## Reverse Proxy
 As of this v0.3.1, you will need to setup your own reverse proxy.
