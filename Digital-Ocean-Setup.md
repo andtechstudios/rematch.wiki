@@ -24,7 +24,7 @@
 6. Start the server with `docker-compose up`.
 
 ## Reverse Proxy
-As of this v0.3.1, you will need to setup your own reverse proxy.
+As of `v0.3.1`, you will need to setup your own reverse proxy.
 
 ### Caddy
 1. Install [Caddy](https://caddyserver.com/docs/install#debian-ubuntu-raspbian).
